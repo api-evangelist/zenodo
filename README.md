@@ -1,4 +1,4 @@
-# Zenodo (zenodo)
+# Zenodo
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -64,87 +64,197 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Zenodo is a free, open research data repository operated by CERN and co-developed under the European OpenAIRE program. It enables researchers to deposit, share, and preserve any research output — including datasets, software, papers, preprints, presentations, and multimedia — regardless of format, size, or discipline. Every upload receives a persistent DOI for citation and long-term discoverability. Zenodo provides a REST API for programmatic deposit management, record search and retrieval, and file management, as well as an OAI-PMH endpoint for bulk metadata harvesting. The platform is built on InvenioRDM and stores all data at the CERN Data Centre in Geneva with replicas and nightly tape backups.
+Zenodo is a free, open research data repository operated by CERN and co-developed under the European OpenAIRE program. It enables researchers to deposit, share, and preserve any research output — including datasets, software, papers, preprints, presentations, and multimedia — regardless of format, size, or discipline. Every upload receives a Digital Object Identifier (DOI) for persistent citation and discoverability. Zenodo provides a REST API for programmatic deposit management, record search and retrieval, and file management, as well as an OAI-PMH endpoint for metadata harvesting. The platform is built on InvenioRDM and stores all data at the CERN Data Centre with replicas and nightly tape backups.
 
-APIs.json: [https://raw.githubusercontent.com/api-evangelist/zenodo/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/zenodo/refs/heads/main/apis.yml)
+**Areas:** Research · Open Data · Repository · DOI · Datasets · Software · CERN · OpenAIRE · InvenioRDM · Open Science · Metadata · Harvesting
 
-Naftiko: [https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=zenodo-api-evangelist&utm_content=repo](https://github.com/naftiko/fleet?utm_source=api-evangelist&utm_medium=readme&utm_campaign=zenodo-api-evangelist&utm_content=repo)
+## Zenodo on APIs.io
 
-## Tags
+Everything profiled for Zenodo is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/zenodo/](https://apis.io/providers/zenodo/)** — or go straight to one of the APIs or properties below.
 
-Research, Open Data, Repository, DOI, Datasets, Software, CERN, OpenAIRE, InvenioRDM, Open Science, Metadata, Harvesting
+### APIs (24)
 
-## APIs
+- [Zenodo Access API](https://apis.io/apis/zenodo/zenodo-access-api/) — Access control and sharing
+- [Zenodo Audit Logs API](https://apis.io/apis/zenodo/zenodo-audit-logs-api/) — Audit log entries and search
+- [Zenodo Avatars API](https://apis.io/apis/zenodo/zenodo-avatars-api/) — User and group avatars
+- [Zenodo Comments API](https://apis.io/apis/zenodo/zenodo-comments-api/) — Request comments and discussions
+- [Zenodo Communities API](https://apis.io/apis/zenodo/zenodo-communities-api/) — Community management endpoints
+- [Zenodo Communities Invitations API](https://apis.io/apis/zenodo/zenodo-communities-invitations-api/) — Community invitation management
+- [Zenodo Communities logo API](https://apis.io/apis/zenodo/zenodo-communities-logo-api/) — Community logo management
+- [Zenodo Communities Members API](https://apis.io/apis/zenodo/zenodo-communities-members-api/) — Community membership management
+- [Zenodo Drafts API](https://apis.io/apis/zenodo/zenodo-drafts-api/) — Draft record management
+- [Zenodo Drafts Files upload API](https://apis.io/apis/zenodo/zenodo-drafts-files-upload-api/) — Draft file upload workflow
+- [Zenodo Export API](https://apis.io/apis/zenodo/zenodo-export-api/) — Record export functionality
+- [Zenodo Featured Communities API](https://apis.io/apis/zenodo/zenodo-featured-communities-api/) — Featured communities management
+- [Zenodo Groups API](https://apis.io/apis/zenodo/zenodo-groups-api/) — Group management endpoints
+- [Zenodo OAI-PMH API](https://apis.io/apis/zenodo/zenodo-oai-pmh-api/) — Open Archives Initiative Protocol for Metadata Harvesting endpoint that allows bulk harvesting of Zenodo metadata in formats including oai_dc, marcxml, and…
+- [Zenodo OAI-PMH Sets API](https://apis.io/apis/zenodo/zenodo-oai-pmh-sets-api/) — OAI-PMH set management
+- [Zenodo Records API](https://apis.io/apis/zenodo/zenodo-records-api/) — Record and draft management endpoints
+- [Zenodo Records Files API](https://apis.io/apis/zenodo/zenodo-records-files-api/) — File management operations on published records
+- [Zenodo Records Versions API](https://apis.io/apis/zenodo/zenodo-records-versions-api/) — Record version management
+- [Zenodo Request Actions API](https://apis.io/apis/zenodo/zenodo-request-actions-api/) — Request actions and lifecycle management
+- [Zenodo Requests API](https://apis.io/apis/zenodo/zenodo-requests-api/) — Request management endpoints
+- [Zenodo Statistics API](https://apis.io/apis/zenodo/zenodo-statistics-api/) — Statistics and analytics endpoints
+- [Zenodo Timeline API](https://apis.io/apis/zenodo/zenodo-timeline-api/) — Request timeline and history
+- [Zenodo Users API](https://apis.io/apis/zenodo/zenodo-users-api/) — User management endpoints
+- [Zenodo Vocabularies API](https://apis.io/apis/zenodo/zenodo-vocabularies-api/) — Vocabulary and controlled terms endpoints
 
-### Zenodo REST API
+### Published properties
 
-The primary REST API for Zenodo allowing programmatic deposit creation, file upload, record publication, and record search and retrieval. Authenticates via OAuth 2.0 personal access tokens (Bearer tokens). Provides endpoints for deposits, records, files, communities, funders, grants, and licenses.
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-- Documentation: https://developers.zenodo.org/
-- Base URL: https://zenodo.org/api
-- Sandbox: https://sandbox.zenodo.org
+#### Agentic access (1)
 
-### Zenodo OAI-PMH API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Open Archives Initiative Protocol for Metadata Harvesting endpoint for bulk harvesting of Zenodo metadata in formats including oai_dc, marcxml, and oai_datacite4. Supports selective harvesting by community set.
+- [Zenodo Agentic Access](https://apis.io/agentic-access/zenodo/zenodo-agentic-access/)
 
-- Documentation: https://developers.zenodo.org/#oai-pmh
-- Base URL: https://zenodo.org/oai2d
+#### JSON Schema (1)
 
-## Plans, Rate Limits, and FinOps
+The data models the API reads and writes.
 
-### Plans
+- [Zenodo Record](https://apis.io/schemas/zenodo/zenodo-record/)
 
-Zenodo is fully free. All registered users receive the same access level with no paid tiers.
+#### JSON-LD (1)
 
-- 50 GB storage per record (up to 100 files)
-- 150 GB additional allowance distributable across records
-- One-time quota increase up to 200 GB per record available on request
-- Full REST API and OAI-PMH access included
+Linked-data contexts for the provider's vocabulary.
 
-Details: [plans/zenodo-plans-pricing.yml](plans/zenodo-plans-pricing.yml)
+- [Zenodo Context](https://apis.io/jsonld/zenodo/zenodo-context/)
 
-### Rate Limits
+#### Vocabulary (1)
 
-| Scope | Limit | Window |
-|---|---|---|
-| REST API (authenticated) | 100 requests | per minute |
-| REST API (authenticated) | 5,000 requests | per hour |
-| REST API (guest) | 60 requests | per minute |
-| REST API (guest) | 2,000 requests | per hour |
-| Search API | 30 requests | per minute |
-| OAI-PMH | 30 requests | per minute |
-| Sandbox (guest) | 133 requests | per minute |
+The provider's domain terms, defined.
 
-Throttle response: HTTP 429. Headers: `X-RateLimit-Limit`, `X-RateLimit-Remaining`, `X-RateLimit-Reset`.
+- [Zenodo Vocabulary](https://apis.io/vocabularies/zenodo/zenodo-vocabulary/)
 
-Details: [rate-limits/zenodo-rate-limits.yml](rate-limits/zenodo-rate-limits.yml)
+#### Examples (1)
 
-### FinOps
+Example requests and responses.
 
-Zenodo is free with no billing. FinOps guidance focuses on storage quota visibility, rate-limit optimization through authentication, and fair-use policy compliance.
+- [Zenodo Create Record Example](https://apis.io/examples/zenodo/zenodo-create-record-example/)
 
-Details: [finops/zenodo-finops.yml](finops/zenodo-finops.yml)
+#### Collections (24)
 
-## Timestamps
+Postman and Open Collection request collections.
 
-- Created: 2026-06-12
-- Modified: 2026-06-12
+- [Zenodo REST Access API](https://apis.io/collections/zenodo/open-zenodo-access-api/)
+- [Zenodo REST Access Audit Logs API](https://apis.io/collections/zenodo/open-zenodo-audit-logs-api/)
+- [Zenodo REST Access Avatars API](https://apis.io/collections/zenodo/open-zenodo-avatars-api/)
+- [Zenodo REST Access Comments API](https://apis.io/collections/zenodo/open-zenodo-comments-api/)
+- [Zenodo REST Access Communities API](https://apis.io/collections/zenodo/open-zenodo-communities-api/)
+- [Zenodo REST Access Communities Invitations API](https://apis.io/collections/zenodo/open-zenodo-communities-invitations-api/)
+- [Zenodo REST Access Communities logo API](https://apis.io/collections/zenodo/open-zenodo-communities-logo-api/)
+- [Zenodo REST Access Communities Members API](https://apis.io/collections/zenodo/open-zenodo-communities-members-api/)
+- [Zenodo REST Access Drafts API](https://apis.io/collections/zenodo/open-zenodo-drafts-api/)
+- [Zenodo REST Access Drafts Files upload API](https://apis.io/collections/zenodo/open-zenodo-drafts-files-upload-api/)
+- [Zenodo REST Access Export API](https://apis.io/collections/zenodo/open-zenodo-export-api/)
+- [Zenodo REST Access Featured Communities API](https://apis.io/collections/zenodo/open-zenodo-featured-communities-api/)
+- [Zenodo REST Access Groups API](https://apis.io/collections/zenodo/open-zenodo-groups-api/)
+- [Zenodo REST Access OAI-PMH API](https://apis.io/collections/zenodo/open-zenodo-oai-pmh-api/)
+- [Zenodo REST Access OAI-PMH Sets API](https://apis.io/collections/zenodo/open-zenodo-oai-pmh-sets-api/)
+- [Zenodo REST Access Records API](https://apis.io/collections/zenodo/open-zenodo-records-api/)
+- [Zenodo REST Access Records Files API](https://apis.io/collections/zenodo/open-zenodo-records-files-api/)
+- [Zenodo REST Access Records Versions API](https://apis.io/collections/zenodo/open-zenodo-records-versions-api/)
+- [Zenodo REST Access Request Actions API](https://apis.io/collections/zenodo/open-zenodo-request-actions-api/)
+- [Zenodo REST Access Requests API](https://apis.io/collections/zenodo/open-zenodo-requests-api/)
+- [Zenodo REST Access Statistics API](https://apis.io/collections/zenodo/open-zenodo-statistics-api/)
+- [Zenodo REST Access Timeline API](https://apis.io/collections/zenodo/open-zenodo-timeline-api/)
+- [Zenodo REST Access Users API](https://apis.io/collections/zenodo/open-zenodo-users-api/)
+- [Zenodo REST Access Vocabularies API](https://apis.io/collections/zenodo/open-zenodo-vocabularies-api/)
 
-## Common Properties
+#### Governance rules (1)
 
-| Type | URL |
+Spectral rulesets for the provider's contracts.
+
+- [Zenodo — jsonschema rules](https://apis.io/rules/zenodo/zenodo-jsonschema-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Zenodo Authentication](https://apis.io/security/zenodo/zenodo-authentication/)
+- [Zenodo Domain Security](https://apis.io/security/zenodo/zenodo-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Zenodo Plans Pricing](https://apis.io/plans/zenodo/zenodo-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Zenodo Rate Limits](https://apis.io/rate-limits/zenodo/zenodo-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Zenodo Finops](https://apis.io/finops/zenodo/zenodo-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://zenodo.org/)
+- [Documentation](https://help.zenodo.org/docs/)
+- [Support](https://support.zenodo.org/)
+- [Blog](https://blog.zenodo.org/)
+- [GitHub](https://github.com/zenodo)
+- [Status](https://stats.uptimerobot.com/vlYOVuWgM/)
+
+## API Evangelist rating
+
+**Kin Score 40.1** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
 |---|---|
-| Website | https://zenodo.org/ |
-| Documentation | https://help.zenodo.org/docs/ |
-| Developer Portal | https://developers.zenodo.org/ |
-| GitHub Organization | https://github.com/zenodo |
-| Blog | https://blog.zenodo.org/ |
-| Status Page | https://stats.uptimerobot.com/vlYOVuWgM/ |
-| X / Twitter | https://x.com/ZENODO_ORG |
-| Support | https://support.zenodo.org/ |
-| About | https://about.zenodo.org/ |
+| Discoverability | 66.1 |
+| Contract quality | 60.7 |
+| Contract governance | 23.5 |
+| Operational transparency | 26.3 |
+| Developer ergonomics | 45.2 |
+| Access clarity | 5.3 |
 
-## Maintainers
+**Agent readiness 23.8** — agent-aware
 
-**Kin Lane** — kin@apievangelist.com
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 16.7** — Government & Public Sector
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zenodo/](https://apis.io/providers/zenodo/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Zenodo: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/zenodo/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
