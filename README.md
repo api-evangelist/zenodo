@@ -109,10 +109,12 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Zenodo Agentic Access](https://apis.io/agentic-access/zenodo/zenodo-agentic-access/)
 
-#### JSON Schema (1)
+#### JSON Schema (3)
 
 The data models the API reads and writes.
 
+- [AuditLogEntry](https://apis.io/schemas/zenodo/zenodo-audit-log-entry/)
+- [AuditLogList](https://apis.io/schemas/zenodo/zenodo-audit-log-list/)
 - [Zenodo Record](https://apis.io/schemas/zenodo/zenodo-record/)
 
 #### JSON-LD (1)
@@ -162,11 +164,12 @@ Postman and Open Collection request collections.
 - [Zenodo REST Access Users API](https://apis.io/collections/zenodo/open-zenodo-users-api/)
 - [Zenodo REST Access Vocabularies API](https://apis.io/collections/zenodo/open-zenodo-vocabularies-api/)
 
-#### Governance rules (1)
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Zenodo — jsonschema rules](https://apis.io/rules/zenodo/zenodo-jsonschema-spectral-rules/)
+- [Zenodo API Rules](https://apis.io/rules/zenodo/zenodo-rules/)
 
 #### Security (2)
 
@@ -206,18 +209,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 40.1** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 41.1** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 60.7 |
+| Discoverability | 73.2 |
+| Contract quality | 66.1 |
 | Contract governance | 23.5 |
-| Operational transparency | 26.3 |
+| Operational transparency | 26.2 |
 | Developer ergonomics | 45.2 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 23.8** — agent-aware
+**Agent readiness 28.8** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -227,7 +230,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | verified |
 | OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
@@ -242,8 +245,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Government & Public Sector
+**Regulatory alignment 10.8** — Government & Public Sector
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/zenodo/](https://apis.io/providers/zenodo/).
 
